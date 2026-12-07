@@ -1,5 +1,5 @@
-from nodes import MAX_ROUNDS, route_after_check
-from schemas import BudgetCheck, CostItem, Itinerary
+from src.nodes import MAX_ROUNDS, route_after_check
+from src.schemas import BudgetCheck, CostItem, Itinerary
 
 OVER = BudgetCheck(
     total_cost=500.0,

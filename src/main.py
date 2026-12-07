@@ -1,8 +1,8 @@
 import argparse
 import sys
 
-from nodes import graph
-from schemas import TravelRequest
+from src.nodes import graph
+from src.schemas import TravelRequest
 
 DEMO_REQUESTS = [
     TravelRequest(destination="杭州", days=3, budget=3000, preferences="自然风光+美食"),

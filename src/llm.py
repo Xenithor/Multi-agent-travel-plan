@@ -5,7 +5,7 @@ import httpx
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 
 _http_client = httpx.Client(trust_env=False, timeout=60)

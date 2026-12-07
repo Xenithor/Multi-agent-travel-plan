@@ -1,8 +1,8 @@
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
-from nodes import graph
-from schemas import BudgetCheck, FinalPlan, TravelRequest
+from src.nodes import graph
+from src.schemas import BudgetCheck, FinalPlan, TravelRequest
 
 app = FastAPI(title="多智能体短途旅行规划")
 
